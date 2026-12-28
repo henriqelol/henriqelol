@@ -24,7 +24,7 @@ the repetitive parts of the team's operational routine.
 The projects below are small, personal ones. Most of my work over the years lives in private company repositories, so
 what you see on this profile is only a small slice of it.
 
-- [tunning_db](https://github.com/henriqelol/tunning_db): an HTTP API in Go that generates MySQL 8.0/8.4 configuration
+- [tuning_db](https://github.com/henriqelol/tuning_db): an HTTP API in Go that generates MySQL 8.0/8.4 configuration
   from a machine's memory and vCPUs, with an Ansible playbook to roll it out.
 - [droplet_optimizer](https://github.com/henriqelol/droplet_optimizer): rightsizing recommendations for DigitalOcean
   Droplets based on their actual CPU, memory and disk usage.
