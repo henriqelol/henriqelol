@@ -28,8 +28,8 @@ what you see on this profile is only a small slice of it.
   from a machine's memory and vCPUs, with an Ansible playbook to roll it out.
 - [droplet_optimizer](https://github.com/henriqelol/droplet_optimizer): rightsizing recommendations for DigitalOcean
   Droplets based on their actual CPU, memory and disk usage.
-- [OpenStack-Tutorial](https://github.com/henriqelol/OpenStack-Tutorial): a hands-on OpenStack guide in Brazilian
-  Portuguese, from DevStack to the core services.
+- [OpenStack-Tutorial](https://github.com/henriqelol/OpenStack-Tutorial): a hands-on OpenStack guide, from a DevStack lab
+  environment to the core services.
 
 ### Tools
 
